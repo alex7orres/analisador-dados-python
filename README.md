@@ -1,0 +1,1 @@
+# analisador-dados-python
